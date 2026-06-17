@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Database files
+*.db
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Flet build output
+.flet/
